@@ -1,0 +1,7 @@
+{
+  "result": "passed",
+  "method": "Independent copied source tree, excluding .git, runtime data and node_modules. Ran node --test tests/*.test.mjs and node tools/verify.mjs.",
+  "private_workspace_dependencies": false,
+  "package_install_required": false,
+  "screenshots_reproduced": true
+}

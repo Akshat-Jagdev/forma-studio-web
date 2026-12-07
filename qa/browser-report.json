@@ -1,0 +1,51 @@
+{
+  "project": "forma-studio-web",
+  "checkedAt": "2026-12-07T12:44:17.666Z",
+  "node": "v24.19.0",
+  "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "checks": [
+    {
+      "name": "layout and images at 1440px",
+      "result": "passed"
+    },
+    {
+      "name": "layout and images at 768px",
+      "result": "passed"
+    },
+    {
+      "name": "layout and images at 390px",
+      "result": "passed"
+    },
+    {
+      "name": "form fields have accessible labels",
+      "result": "passed"
+    },
+    {
+      "name": "category filtering",
+      "result": "passed"
+    },
+    {
+      "name": "project detail route",
+      "result": "passed"
+    },
+    {
+      "name": "brief persisted with honest receipt",
+      "result": "passed"
+    },
+    {
+      "name": "storage denial retains inputs and shows failure",
+      "result": "passed"
+    },
+    {
+      "name": "no browser runtime exceptions",
+      "result": "passed"
+    }
+  ],
+  "screenshots": [
+    "desktop.png",
+    "mobile.png",
+    "interaction.png",
+    "full-page.png"
+  ],
+  "note": "Local synthetic demo verification. Not a production/security/performance certification."
+}
